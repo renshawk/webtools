@@ -7,14 +7,14 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		B85E8A3430CAF06C004CD239 /* TShirt Logo Clean.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "TShirt Logo Clean.html"; sourceTree = "<group>"; };
+		B85E8A3430CAF06C004CD239 /* TShirtLogoClean.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = TShirtLogoClean.html; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
 		B85E8A2D30CAF04A004CD239 = {
 			isa = PBXGroup;
 			children = (
-				B85E8A3430CAF06C004CD239 /* TShirt Logo Clean.html */,
+				B85E8A3430CAF06C004CD239 /* TShirtLogoClean.html */,
 			);
 			sourceTree = "<group>";
 		};
